@@ -27,13 +27,17 @@ App Store에 출시하여 운영하며 기능 개선과 유지보수를 이어�
 
 #### 기술 구성
 
-| 영역 | 기술 |
+| 영역 | 기술 및 적용 내용 |
 | --- | --- |
 | Backend | Java, Spring Boot, Spring Security, Spring Data JPA |
-| Architecture | Spring Modulith |
-| Batch | Spring Batch |
-| Database | MySQL, Flyway |
+| Architecture | Spring Modulith 기반 도메인 모듈 구성 |
+| Batch | Spring Batch 기반 먹방 영상 수집 및 데이터 정리 |
+| Database / Cache | MySQL, Redis, Flyway |
 | App | Flutter, Dart |
+| Infrastructure | AWS EC2·RDS·S3·ECR, Nginx |
+| CI/CD | GitHub Actions, Docker, Docker Compose |
+| Testing | JUnit 5, Testcontainers, JaCoCo, k6 |
+| Monitoring | Spring Boot Actuator, Micrometer, Firebase Crashlytics |
 
 ## 🛠 Tech Stack
 
@@ -45,10 +49,12 @@ App Store에 출시하여 운영하며 기능 개선과 유지보수를 이어�
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square)
 ![Spring Batch](https://img.shields.io/badge/Spring%20Batch-6DB33F?style=flat-square)
+![Spring Modulith](https://img.shields.io/badge/Spring%20Modulith-6DB33F?style=flat-square)
 
-### Database
+### Database / Cache
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
 
 ### App
@@ -66,9 +72,32 @@ App Store에 출시하여 운영하며 기능 개선과 유지보수를 이어�
 ### Infrastructure
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Amazon EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=flat-square)
 ![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=flat-square)
 ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=flat-square)
+![Amazon ECR](https://img.shields.io/badge/Amazon%20ECR-FF9900?style=flat-square)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Apache Tomcat](https://img.shields.io/badge/Apache%20Tomcat-F8DC75?style=flat-square&logo=apachetomcat&logoColor=black)
+
+### Build / CI/CD
+
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+### Testing
+
+![JUnit 5](https://img.shields.io/badge/JUnit%205-25A162?style=flat-square)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-000000?style=flat-square)
+![JaCoCo](https://img.shields.io/badge/JaCoCo-C71A36?style=flat-square)
+![k6](https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white)
+
+### Monitoring
+
+![Spring Boot Actuator](https://img.shields.io/badge/Spring%20Boot%20Actuator-6DB33F?style=flat-square)
+![Micrometer](https://img.shields.io/badge/Micrometer-117A7A?style=flat-square)
+![Firebase Crashlytics](https://img.shields.io/badge/Firebase%20Crashlytics-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ### Tools
 
