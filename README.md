@@ -14,7 +14,7 @@
 원하는 조건에 맞는 음식을 추천하고, 검색부터 레시피와 먹방 영상 확인까지 한곳에서 이어갈 수 있는 서비스입니다.  
 App Store에 출시하여 운영하며 기능 개선과 유지보수를 이어가고 있습니다.
 
-[📱 App Store에서 다운로드](https://apps.apple.com/kr/app/id6825155650) · [💻 GitHub 저장소](https://github.com/kdj9878/food-recommand-app)
+[🌐 메추리 소개](https://meochuri.xyz/) · [💻 GitHub 저장소](https://github.com/kdj9878/food-recommand-app)
 
 #### 주요 기능
 
